@@ -10,7 +10,7 @@
 
 用 Ventoy 把这个 ISO 直接拷进 64G 的 U 盘。（询问 AI 后，Ventoy 跟 UltraISO 不一样，它只在 U 盘开头写一小块引导，ISO 直接拷进去就能用，一个 U 盘可以放好几个系统，剩下的空间照常存文件，不用每次换系统都重新格式化，所以这里选择用 Ventoy 的方法。）
 
-![Ventoy 盘里的 Ubuntu 镜像](assets/ventoy-iso.png)
+![Ventoy 盘里的 Ubuntu 镜像](ventoy-iso.png)
 
 ### 3. 关 BitLocker
 
@@ -32,13 +32,13 @@
 
 开机按 F2 进到 Legion 的简化界面，点右下角 More Settings 进入完整的 BIOS。Security 页把 Secure Boot 设成 Disabled，不然第三方驱动加载不了。
 
-![Secure Boot 设为 Disabled](assets/secure-boot-disabled.jpeg)
+![Secure Boot 设为 Disabled](secure-boot-disabled.jpeg)
 
 因为我的电脑是纯固态的新机器，BIOS 里没有 SATA/RST/AHCI/VMD 这些开关，老教程里改 RST 的步骤在这里用不上，直接跳过。
 
 Boot 页把 EFI USB Device 调到第一位，F10 保存，好从 U 盘启动安装。
 
-![Boot 页把 EFI USB Device 调到第一位](assets/boot-order-usb.jpeg)
+![Boot 页把 EFI USB Device 调到第一位](boot-order-usb.jpeg)
 
 ## 三、系统安装
 
@@ -58,7 +58,7 @@ Ubuntu Pro 选 Skip for now，系统信息上报选不发送，定位服务关�
 
 重启之后会进 GRUB 菜单，可以选 Ubuntu 或者 Windows。这时安装完毕重启后的第一选择会是 Ubuntu。
 
-![GRUB 引导菜单](assets/grub-menu.jpeg)
+![GRUB 引导菜单](grub-menu.jpeg)
 
 后续引导默认选项可以修改回 Windows。
 
@@ -80,6 +80,6 @@ Ubuntu Pro 选 Skip for now，系统信息上报选不发送，定位服务关�
 
 （安装完后的 Ubuntu 如下图）
 
-![安装完后的 Ubuntu 桌面](assets/ubuntu-desktop.jpeg)
+![安装完后的 Ubuntu 桌面](ubuntu-desktop.jpeg)
 ## 
 
